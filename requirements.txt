@@ -23,3 +23,6 @@ langchain-community>=0.3
 langchain-chroma>=0.1
 langchain-huggingface>=0.1
 langchain-ollama>=0.1
+
+# IT7075 Module 6 — Mini Project 5 (LangGraph agent)
+langgraph>=1.0

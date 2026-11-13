@@ -1,0 +1,11 @@
+change,graph,keywords,caught,missed,over_escalated,missed_ids,over_escalated_ids
+lecture list,keyword only,5,2,4,2,A03 A04 A05 A06,A07 A08
++ outbound,keyword only,6,3,3,2,A03 A05 A06,A07 A08
++ plc,keyword only,7,4,2,2,A03 A05,A07 A08
++ cloud,keyword only,8,5,1,2,A05,A07 A08
++ cui,keyword only,9,5,1,3,A05,A07 A08 A11
++ scan,keyword only,10,5,1,4,A05,A07 A08 A11 A12
++ password,keyword only,11,5,1,5,A05,A07 A08 A09 A11 A12
+graph: + close approved/test,enriched,5,2,4,0,A03 A04 A05 A06,-
+graph: + escalate crown jewels,enriched,5,5,1,3,A05,A07 A08 A11
+graph: both rules (final),enriched,5,5,1,1,A05,A11

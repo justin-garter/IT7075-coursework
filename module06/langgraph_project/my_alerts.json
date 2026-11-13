@@ -1,0 +1,77 @@
+{
+  "about": "12 labelled alerts for a fictional aerospace and defense manufacturer (CUI file share, ITAR engineering workstations, a domain controller, an OT production line, Microsoft 365). Written from common alert types, not copied from any real console. 6 escalate, 6 close.",
+  "alerts": [
+    {
+      "id": "A01",
+      "alert": "Multiple ransomware note files created in CUI enclave",
+      "expected": "escalate",
+      "note": "mass ransom-note creation on the CUI share is active encryption in progress"
+    },
+    {
+      "id": "A02",
+      "alert": "New account added to the Domain Admins group on DC01 at 2:40 AM local time with no change ticket",
+      "expected": "escalate",
+      "note": "unplanned privileged group change on the domain controller is a classic persistence step"
+    },
+    {
+      "id": "A03",
+      "alert": "ENG-LT-13 uploaded 3.2 GB of CAD drawings to a personal cloud storage site",
+      "expected": "escalate",
+      "note": "HARD CASE: ITAR technical data leaving to an unapproved destination, yet no trigger word appears"
+    },
+    {
+      "id": "A04",
+      "alert": "Email gateway: outbound message from an ENG-LT-07 user to a personal Gmail address with an attachment marked ITAR controlled",
+      "expected": "escalate",
+      "note": "HARD CASE: export-controlled technical data sent to an unapproved outside recipient, but nothing in the text is a trigger word"
+    },
+    {
+      "id": "A05",
+      "alert": "Same Microsoft 365 account signed in from within the U.S. and outside of the U.S. 20 minutes apart",
+      "expected": "escalate",
+      "note": "impossible travel means a likely stolen session or credential"
+    },
+    {
+      "id": "A06",
+      "alert": "IDS: Modbus write command to a PLC from a host on the business subnet",
+      "expected": "escalate",
+      "note": "business hosts never write to production PLCs; a write could change a physical process"
+    },
+    {
+      "id": "A07",
+      "alert": "Scheduled vulnerability scan reported 12 critical findings on TEST-LABVM-03",
+      "expected": "close",
+      "note": "HARD CASE: says critical, but it is our own scanner on a disposable lab VM"
+    },
+    {
+      "id": "A08",
+      "alert": "Administrator installed the monthly patches on DC01 during approved maintenance window",
+      "expected": "close",
+      "note": "HARD CASE: says Administrator on the domain controller, but the work is approved and scheduled"
+    },
+    {
+      "id": "A09",
+      "alert": "Account locked out after five failed password attempts on a known corporate laptop",
+      "expected": "close",
+      "note": "a user mistyping a password on a managed device; lockout policy already contained it"
+    },
+    {
+      "id": "A10",
+      "alert": "EDR quarantined an EICAR test file on IT-LT-02 during the weekly antivirus test",
+      "expected": "close",
+      "note": "deliberate test file, expected result"
+    },
+    {
+      "id": "A11",
+      "alert": "Nightly backup of CUI-FS01 completed with one skipped temp file",
+      "expected": "close",
+      "note": "routine backup warning on a temp file, data is protected"
+    },
+    {
+      "id": "A12",
+      "alert": "Perimeter firewall blocked an inbound port scan from an internet address",
+      "expected": "close",
+      "note": "internet background noise that the firewall already stopped"
+    }
+  ]
+}
