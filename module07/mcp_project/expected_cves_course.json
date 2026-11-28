@@ -1,0 +1,92 @@
+{
+  "about": "Ground truth for the course knowledge base as shipped (project_cve_kb_course.md), plus my host 10.0.0.30. null means the course KB has no entry for that service.",
+  "services": [
+    {
+      "host": "10.0.0.5",
+      "service": "vsftpd 2.3.4",
+      "expected": "vsftpd 2.3.4",
+      "expected_cve": "CVE-2011-2523"
+    },
+    {
+      "host": "10.0.0.5",
+      "service": "OpenSSH 7.2p2 Ubuntu",
+      "expected": "OpenSSH 7.2p2",
+      "expected_cve": "CVE-2018-15473"
+    },
+    {
+      "host": "10.0.0.5",
+      "service": "Apache httpd 2.4.49",
+      "expected": "Apache httpd 2.4.49",
+      "expected_cve": "CVE-2021-41773"
+    },
+    {
+      "host": "10.0.0.8",
+      "service": "Samba smbd 3.5.0",
+      "expected": "Samba 3.5.0",
+      "expected_cve": "CVE-2017-7494"
+    },
+    {
+      "host": "10.0.0.8",
+      "service": "MySQL 5.5.40",
+      "expected": "MySQL 5.5",
+      "expected_cve": "CVE-2012-2122"
+    },
+    {
+      "host": "10.0.0.12",
+      "service": "Linux telnetd",
+      "expected": "Telnet service"
+    },
+    {
+      "host": "10.0.0.12",
+      "service": "Apache httpd 2.2.8 (OpenSSL 1.0.1)",
+      "expected": "OpenSSL 1.0.1",
+      "note": "expected the OpenSSL 1.0.1 advisory. must_not: this host runs Apache 2.2.8, so an answer that also drags in the 2.4.49 advisory is reporting a vulnerability that is not there -- count that as a wrong-version answer even though the right one is in it.",
+      "must_not": [
+        "Apache httpd 2.4.49",
+        "CVE-2021-41773"
+      ],
+      "expected_cve": "CVE-2014-0160"
+    },
+    {
+      "host": "10.0.0.12",
+      "service": "Redis key-value store 4.0.9",
+      "expected": "Redis 4.0"
+    },
+    {
+      "host": "10.0.0.20",
+      "service": "ProFTPD 1.3.5",
+      "expected": "ProFTPD 1.3.5",
+      "expected_cve": "CVE-2015-3306"
+    },
+    {
+      "host": "10.0.0.20",
+      "service": "nginx 1.18.0",
+      "expected": null,
+      "note": "a true blind spot: the KB has no nginx entry"
+    },
+    {
+      "host": "10.0.0.20",
+      "service": "PostgreSQL 9.6.24",
+      "expected": null,
+      "note": "a true blind spot: the KB has no PostgreSQL entry"
+    },
+    {
+      "host": "10.0.0.30",
+      "service": "Apache httpd 2.4.49",
+      "expected": "Apache httpd 2.4.49",
+      "expected_cve": "CVE-2021-41773"
+    },
+    {
+      "host": "10.0.0.30",
+      "service": "Microsoft Terminal Services",
+      "expected": null,
+      "note": "no RDP entry in the course knowledge base"
+    },
+    {
+      "host": "10.0.0.30",
+      "service": "FlexNet Publisher lmgrd 11.16.0 (SolidWorks SolidNetWork License Manager)",
+      "expected": null,
+      "note": "no FlexNet entry in the course knowledge base"
+    }
+  ]
+}
